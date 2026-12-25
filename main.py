@@ -14,7 +14,7 @@ bottoken = None
 # start the bot
 logging.info("Starting...")
 apiid = 6
-apihash = "REMOVED"
+apihash = "YOUR_API_HASH"
 
 try:
     bottoken = config("BOT_TOKEN")
